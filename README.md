@@ -11,7 +11,7 @@
 
 <!-- Clean “UI trick” header: badges + typing subtitle (no emojis) -->
 <p>
-  <a href="https://programmer-emmanuel.vercel.app"><strong>Portfolio</strong></a>
+  <a href="https://emma.is-a.dev"><strong>Portfolio</strong></a>
   &nbsp;·&nbsp;
   <a href="mailto:ue9938090@gmail.com"><strong>Email</strong></a>
   &nbsp;·&nbsp;
