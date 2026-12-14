@@ -55,6 +55,10 @@ I build **production-ready web applications** and **AI-powered product experienc
 ### 1) Inbox Revenue Intelligence
 Gmail-connected revenue intelligence that surfaces unanswered leads, stalled proposals, potentially overdue invoices, and missed follow-ups. Each finding includes supporting evidence, and follow-up drafts remain under the user's control. AI assistance is optional.
 
+**Highlights**
+- Deterministic-first detection with explainable evidence
+- Editable follow-up drafts; users decide what gets sent
+
 **Tech:** Next.js, TypeScript, PostgreSQL, Gmail API  
 **Repo:** https://github.com/legendONE382/ai-revenue-recovery
 
@@ -62,6 +66,10 @@ Gmail-connected revenue intelligence that surfaces unanswered leads, stalled pro
 
 ### 2) CareerAgent.ai
 A browser-based career coach that turns a job description and resume into a tailored resume, estimated ATS comparison, and role-specific mock interview. It supports recorded video answers and AI feedback without requiring an account or database.
+
+**Highlights**
+- Connects resume tailoring directly to interview preparation
+- Provides feedback on answer structure, delivery, and presentation
 
 **Tech:** React, TypeScript, Gemini  
 **Repo:** https://github.com/legendONE382/career-agent-ai  
@@ -72,8 +80,20 @@ A browser-based career coach that turns a job description and resume into a tail
 ### 3) Come & Master Node.js
 An interactive learning platform that guides learners from JavaScript fundamentals to full-stack development. Its Professional Academy and Phaser-based Game Academy share a curriculum and progress system, with a code playground, graded assessments, and classroom tools. Learner code runs in a separately constrained process.
 
+**Highlights**
+- Two learning experiences built on a shared curriculum and assessment engine
+- Isolated, resource-limited execution for learner code
+
 **Tech:** Next.js, TypeScript, PostgreSQL, Drizzle ORM, Phaser  
 **Repo:** https://github.com/legendONE382/Master-Nodejs
+
+---
+
+## Product Focus
+
+- **AI-enabled workflows:** Turning email, documents, and other business information into useful, reviewable actions.
+- **Business applications:** Building focused tools that simplify operational and customer-facing work.
+- **Learning experiences:** Making technical concepts interactive through structured lessons, practice, and feedback.
 
 ---
 
@@ -81,6 +101,14 @@ An interactive learning platform that guides learners from JavaScript fundamenta
 - **Full-stack delivery:** product architecture, frontend, APIs, data, and deployment
 - **AI integration:** grounded workflows, model integrations, and human-reviewed outputs
 - **Product engineering:** reliability, performance, and maintainable codebases
+
+---
+
+## How I Work
+- Start with the user problem and make the intended outcome clear.
+- Choose the simplest architecture that can grow with the product.
+- Treat edge cases, privacy, and failure paths as part of the design.
+- Use AI where it adds value, with clear evidence and user control where needed.
 
 ---
 
